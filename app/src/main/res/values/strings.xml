@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Secure QR</string>
+    <string name="supabase_url">https://supabase11.techbize.com</string>
+    <string name="supabase_key">eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJzdXBhYmFzZSIsImlhdCI6MTc2MDY0NDY4MCwiZXhwIjo0OTE2MzE4MjgwLCJyb2xlIjoiYW5vbiJ9.QQ2HL4MjinVTp7Ps2ssXcuB90NEsgZnYCbMfxi0uy3w</string>
+
+    <string name="select_file">Select File</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="generate_qr_code">Generate QR Code</string>
+    <string name="qr_code_image">QR Code Image</string>
+    <string name="scan_qr_code">Scan QR Code</string>
+    <string name="upload_qr_code">Upload QR Code</string>
+    <string name="decrypt_and_save_file">Decrypt and Save File</string>
+    <string name="share">Share</string>
+    <string name="scan">Scan</string>
+    <string name="save_qr_code">Save QR Code</string>
+    <string name="share_qr_code">Share QR Code</string>
+    <string name="reveal_download_link">Get File</string>
+    <string name="download_file">Download File</string>
+    <string name="scan_or_upload">Scan or Upload a QR Code</string>
+    <string name="generating">Generating...</string>
+    <string name="scanned_data_encrypted">Scanned Data (Encrypted):</string>
+    <string name="clear">Clear</string>
+</resources>
